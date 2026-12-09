@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'home_screen.dart';
 
+//アプリの起動
 void main() {
   runApp(const ModantecApp());
 }
@@ -16,7 +17,7 @@ class ModantecApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF172C48),
+          seedColor: const Color(0xFFF3F6FA),
         ),
         useMaterial3: true,
       ),
