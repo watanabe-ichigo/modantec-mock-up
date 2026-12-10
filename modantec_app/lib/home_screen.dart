@@ -63,7 +63,11 @@ class HomeScreen extends StatelessWidget {
                   child:  VehicleCard(
                         vehicleName: 'トヨタ・ヤリス',
                         vehicleType: 'ガソリン車・1.5L',
-                        image: AssetImage('assets/images/vehicles/yaris.jpg')
+                        image: AssetImage('assets/images/vehicles/yaris.jpg'),
+
+                        //維持費のダミー
+                        monthlyCost: 35000,
+                        annualCost: 420000,
                   ),
               ),
 
