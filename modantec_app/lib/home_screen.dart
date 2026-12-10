@@ -13,7 +13,10 @@ class HomeScreen extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(20),
 
-          child: Column(
+          //既存のcolumnを子widgetとして指定
+          child: SingleChildScrollView(
+
+            child: Column(
              crossAxisAlignment: 
                   CrossAxisAlignment.start,
 
@@ -73,6 +76,9 @@ class HomeScreen extends StatelessWidget {
 
              ],     
             ),
+          )
+
+          
           ) ,
         )
     );

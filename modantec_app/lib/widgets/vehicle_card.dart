@@ -1,5 +1,6 @@
 //CarCardクラス
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 
 //車両情報を表示するwidget
 class VehicleCard extends StatelessWidget {
@@ -32,6 +33,10 @@ class VehicleCard extends StatelessWidget {
   //UI部分の作成
   @override
   Widget build(BuildContext context) {
+
+    //金額をカンマ区切りにするフォーマッター
+    final formatter = NumberFormat('#,##0','ja_JP');
+
     //車両情報をまとめるカード
     return Card(
       //カード外側の余白を無くす
@@ -146,7 +151,7 @@ class VehicleCard extends StatelessWidget {
 
                             //受け取った月間維持費を表示する
                             Text(
-                              '$monthlyCost',
+                              formatter.format(monthlyCost),
                               style: const TextStyle(
                                 fontSize: 30,
                                 fontWeight: FontWeight.bold,
@@ -182,7 +187,7 @@ class VehicleCard extends StatelessWidget {
 
                             //受け取った年間維持費を表示する
                             Text(
-                              '$annualCost 円',
+                              '${formatter.format(annualCost)}円',
                               style: const TextStyle(
                                 fontWeight: FontWeight.bold,
                                 color: Color(0xFF142D50),
